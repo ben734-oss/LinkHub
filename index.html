@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Link Hub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">LinkHub</div>
+            <div class="search-sort">
+                <div class="search-container">
+                    <span class="search-icon">🔍</span>
+                    <input 
+                        type="text" 
+                        class="search-input" 
+                        id="searchInput" 
+                        placeholder="Search links..."
+                        aria-label="Search links"
+                    >
+                </div>
+                <select class="sort-select" id="sortSelect" aria-label="Sort links by">
+                    <option value="popularity">Sort by Popularity</option>
+                    <option value="alphabetical">Sort A-Z</option>
+                </select>
+            </div>
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    🌙
+                </button>
+                <button class="export-btn" id="exportBtn" aria-label="Export links">
+                    📥 Export
+                </button>
+            </div>
+        </header>
+
+        <aside class="sidebar">
+            <div class="categories">
+                <h3>Categories</h3>
+                <ul class="category-list" id="categoryList" role="listbox" aria-label="Link categories">
+                    <li class="category-item active" data-category="all" role="option" aria-selected="true" tabindex="0">All Links</li>
+                </ul>
+            </div>
+            <button class="add-link-btn" id="addLinkBtn" aria-haspopup="dialog">
+                + Add New Link
+            </button>
+        </aside>
+
+        <main class="main-content">
+            <div class="links-grid" id="linksGrid" role="grid" aria-label="Community links">
+                <!-- Links will be populated dynamically -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Add Link Modal -->
+    <div class="modal" id="addLinkModal" role="dialog" aria-labelledby="modalTitle" aria-hidden="true">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title" id="modalTitle">Add New Link</h2>
+                <button class="close-btn" id="closeModal" aria-label="Close dialog">&times;</button>
+            </div>
+            <form id="linkForm">
+                <div class="form-group">
+                    <label for="linkTitle" class="form-label">Title *</label>
+                    <input type="text" id="linkTitle" class="form-input" required aria-required="true">
+                    <div class="form-error" id="titleError">Title is required</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="linkUrl" class="form-label">URL *</label>
+                    <input type="url" id="linkUrl" class="form-input" required aria-required="true">
+                    <div class="form-error" id="urlError">Please enter a valid URL</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="linkCategory" class="form-label">Category *</label>
+                    <select id="linkCategory" class="form-input" required aria-required="true">
+                        <option value="">Select a category</option>
+                    </select>
+                    <div class="form-error" id="categoryError">Category is required</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="linkDescription" class="form-label">Description</label>
+                    <textarea id="linkDescription" class="form-input" rows="3"></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="linkTags" class="form-label">Tags (comma separated)</label>
+                    <input type="text" id="linkTags" class="form-input" placeholder="javascript, web, tutorial">
+                </div>
+
+                <div class="preview-section">
+                    <div class="preview-title">Preview</div>
+                    <div id="linkPreview" class="link-card">
+                        <div class="link-header">
+                            <h3 class="link-title">Your link title will appear here</h3>
+                            <span class="link-category">category</span>
+                        </div>
+                        <p class="link-description">Description will appear here</p>
+                        <div class="link-tags"></div>
+                        <div class="link-stats">
+                            <span>Popularity: 0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn btn-secondary" id="cancelBtn">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Submit Link</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

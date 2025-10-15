@@ -1,0 +1,735 @@
+[
+    {
+        "id": 41,
+        "title": "A11Y Project",
+        "url": "https://www.a11yproject.com",
+        "category": "accessibility",
+        "description": "A community-driven resource for making the web more accessible",
+        "tags": ["accessibility", "a11y", "ux", "frontend"],
+        "popularity": 82
+    },
+    {
+        "id": 42,
+        "title": "Animista",
+        "url": "https://animista.net",
+        "category": "design",
+        "description": "Collection of ready-to-use CSS animations you can customize",
+        "tags": ["css", "animation", "ui", "design"],
+        "popularity": 83
+    },
+    {
+        "id": 43,
+        "title": "GreenSock (GSAP)",
+        "url": "https://greensock.com",
+        "category": "animation",
+        "description": "A powerful animation library for ultra-smooth, complex UI motion",
+        "tags": ["javascript", "animation", "gsap"],
+        "popularity": 90
+    },
+    {
+        "id": 44,
+        "title": "Framer Motion",
+        "url": "https://www.framer.com/motion",
+        "category": "animation",
+        "description": "A production-ready motion library for React",
+        "tags": ["react", "animation", "framer"],
+        "popularity": 86
+    },
+    {
+        "id": 45,
+        "title": "LottieFiles",
+        "url": "https://lottiefiles.com",
+        "category": "design",
+        "description": "Free animations and tools for using Lottie in web and mobile apps",
+        "tags": ["animation", "lottie", "ui"],
+        "popularity": 88
+    },
+    {
+        "id": 46,
+        "title": "Storybook",
+        "url": "https://storybook.js.org",
+        "category": "tools",
+        "description": "Build and test UI components in isolation",
+        "tags": ["storybook", "ui", "components", "react"],
+        "popularity": 87
+    },
+    {
+        "id": 47,
+        "title": "Testing Library",
+        "url": "https://testing-library.com",
+        "category": "testing",
+        "description": "Popular library for testing frontend components the user-focused way",
+        "tags": ["testing", "react", "frontend"],
+        "popularity": 84
+    },
+    {
+        "id": 48,
+        "title": "Playwright",
+        "url": "https://playwright.dev",
+        "category": "testing",
+        "description": "Reliable end-to-end testing for modern web apps",
+        "tags": ["testing", "e2e", "automation"],
+        "popularity": 88
+    },
+    {
+        "id": 49,
+        "title": "Cypress",
+        "url": "https://www.cypress.io",
+        "category": "testing",
+        "description": "Fast, easy and reliable testing for anything that runs in a browser",
+        "tags": ["testing", "automation", "frontend"],
+        "popularity": 90
+    },
+    {
+        "id": 50,
+        "title": "Netlify",
+        "url": "https://www.netlify.com",
+        "category": "deployment",
+        "description": "Modern deployment platform for frontend and Jamstack apps",
+        "tags": ["deployment", "hosting", "jamstack"],
+        "popularity": 88
+    },
+    {
+        "id": 51,
+        "title": "Render",
+        "url": "https://render.com",
+        "category": "deployment",
+        "description": "Full-stack cloud platform to build and scale web apps",
+        "tags": ["hosting", "backend", "deployment"],
+        "popularity": 83
+    },
+    {
+        "id": 52,
+        "title": "PlanetScale",
+        "url": "https://planetscale.com",
+        "category": "database",
+        "description": "Serverless MySQL platform built for developers",
+        "tags": ["database", "mysql", "serverless"],
+        "popularity": 86
+    },
+    {
+        "id": 53,
+        "title": "Supabase",
+        "url": "https://supabase.com",
+        "category": "database",
+        "description": "Open-source Firebase alternative with Postgres",
+        "tags": ["database", "postgres", "backend"],
+        "popularity": 89
+    },
+    {
+        "id": 54,
+        "title": "Prisma",
+        "url": "https://www.prisma.io",
+        "category": "database",
+        "description": "Next-generation ORM for Node.js and TypeScript",
+        "tags": ["orm", "database", "nodejs"],
+        "popularity": 87
+    },
+    {
+        "id": 55,
+        "title": "Dribbble",
+        "url": "https://dribbble.com",
+        "category": "inspiration",
+        "description": "A platform for discovering UI/UX and graphic design inspiration",
+        "tags": ["ui", "design", "inspiration"],
+        "popularity": 89
+    },
+    {
+        "id": 56,
+        "title": "Mobbin",
+        "url": "https://mobbin.com",
+        "category": "inspiration",
+        "description": "Curated mobile and web UI patterns from real apps",
+        "tags": ["ui", "ux", "patterns"],
+        "popularity": 80
+    },
+    {
+        "id": 57,
+        "title": "Codrops",
+        "url": "https://tympanus.net/codrops",
+        "category": "learning",
+        "description": "Creative tutorials, experiments, and articles on modern frontend",
+        "tags": ["frontend", "ui", "animations"],
+        "popularity": 84
+    },
+    {
+        "id": 58,
+        "title": "WebPageTest",
+        "url": "https://www.webpagetest.org",
+        "category": "performance",
+        "description": "Advanced tool for measuring and analyzing web performance",
+        "tags": ["performance", "analysis", "frontend"],
+        "popularity": 85
+    },
+    {
+        "id": 59,
+        "title": "Bundlephobia",
+        "url": "https://bundlephobia.com",
+        "category": "tools",
+        "description": "Find the cost of adding npm packages to your bundle",
+        "tags": ["npm", "performance", "frontend"],
+        "popularity": 84
+    },
+    {
+        "id": 60,
+        "title": "Caninclude",
+        "url": "https://caninclude.glitch.me",
+        "category": "accessibility",
+        "description": "Quick reference for valid HTML nesting and structure",
+        "tags": ["html", "accessibility", "frontend"],
+        "popularity": 75
+    }
+,
+    {
+        "id": 21,
+        "title": "CodePen",
+        "url": "https://codepen.io",
+        "category": "tools",
+        "description": "Popular online code editor and community for frontend developers",
+        "tags": ["html", "css", "javascript", "editor"],
+        "popularity": 89
+    },
+    {
+        "id": 22,
+        "title": "CodeSandbox",
+        "url": "https://codesandbox.io",
+        "category": "tools",
+        "description": "Online cloud IDE optimized for web development and collaboration",
+        "tags": ["sandbox", "react", "javascript", "frontend"],
+        "popularity": 87
+    },
+    {
+        "id": 23,
+        "title": "JSFiddle",
+        "url": "https://jsfiddle.net",
+        "category": "tools",
+        "description": "Classic live code editor for quick frontend experiments",
+        "tags": ["html", "css", "javascript", "editor"],
+        "popularity": 84
+    },
+    {
+        "id": 24,
+        "title": "Frontend Focus",
+        "url": "https://frontendfoc.us",
+        "category": "newsletter",
+        "description": "Weekly newsletter delivering the best frontend articles and tutorials",
+        "tags": ["frontend", "newsletter", "trends"],
+        "popularity": 79
+    },
+    {
+        "id": 25,
+        "title": "Web Performance Calendar",
+        "url": "https://calendar.perfplanet.com",
+        "category": "performance",
+        "description": "Community-driven calendar packed with performance optimization tips",
+        "tags": ["performance", "optimization", "frontend"],
+        "popularity": 78
+    },
+    {
+        "id": 26,
+        "title": "Squoosh",
+        "url": "https://squoosh.app",
+        "category": "tools",
+        "description": "Powerful open-source image compression tool from Google",
+        "tags": ["images", "optimization", "performance"],
+        "popularity": 85
+    },
+    {
+        "id": 27,
+        "title": "HTMX",
+        "url": "https://htmx.org",
+        "category": "frameworks",
+        "description": "Hypermedia-driven web development for building modern UIs without heavy JS frameworks",
+        "tags": ["htmx", "frontend", "html", "lightweight"],
+        "popularity": 80
+    },
+    {
+        "id": 28,
+        "title": "Eleventy",
+        "url": "https://www.11ty.dev",
+        "category": "frameworks",
+        "description": "A simpler static site generator for fast, modern websites",
+        "tags": ["static", "jamstack", "html", "generator"],
+        "popularity": 81
+    },
+    {
+        "id": 29,
+        "title": "UptimeRobot",
+        "url": "https://uptimerobot.com",
+        "category": "monitoring",
+        "description": "Free website uptime monitoring and alerting service",
+        "tags": ["monitoring", "status", "devops"],
+        "popularity": 82
+    },
+    {
+        "id": 30,
+        "title": "Postman",
+        "url": "https://www.postman.com",
+        "category": "backend",
+        "description": "API platform for building, testing, and managing APIs",
+        "tags": ["api", "backend", "testing"],
+        "popularity": 91
+    },
+    {
+        "id": 31,
+        "title": "Reqres",
+        "url": "https://reqres.in",
+        "category": "backend",
+        "description": "Free API for testing and prototyping frontend apps",
+        "tags": ["api", "testing", "mock"],
+        "popularity": 76
+    },
+    {
+        "id": 32,
+        "title": "OWASP",
+        "url": "https://owasp.org",
+        "category": "security",
+        "description": "Open Web Application Security Project — trusted security best practices",
+        "tags": ["security", "owasp", "web", "appsec"],
+        "popularity": 90
+    },
+    {
+        "id": 33,
+        "title": "CSS Grid Garden",
+        "url": "https://cssgridgarden.com",
+        "category": "learning",
+        "description": "Interactive game that teaches CSS Grid layout in a fun way",
+        "tags": ["css", "grid", "learning", "game"],
+        "popularity": 83
+    },
+    {
+        "id": 34,
+        "title": "Flexbox Froggy",
+        "url": "https://flexboxfroggy.com",
+        "category": "learning",
+        "description": "Playful game to learn CSS Flexbox concepts",
+        "tags": ["css", "flexbox", "learning", "game"],
+        "popularity": 85
+    },
+    {
+        "id": 35,
+        "title": "Codewars",
+        "url": "https://www.codewars.com",
+        "category": "practice",
+        "description": "Gamified coding challenges to improve problem-solving skills",
+        "tags": ["javascript", "python", "coding", "challenge"],
+        "popularity": 88
+    },
+    {
+        "id": 36,
+        "title": "Exercism",
+        "url": "https://exercism.org",
+        "category": "practice",
+        "description": "Hands-on coding exercises with mentor feedback",
+        "tags": ["learning", "backend", "frontend", "coding"],
+        "popularity": 84
+    },
+    {
+        "id": 37,
+        "title": "UI Gradients",
+        "url": "https://uigradients.com",
+        "category": "design",
+        "description": "Beautiful curated gradients for web design",
+        "tags": ["design", "gradients", "ui"],
+        "popularity": 77
+    },
+    {
+        "id": 38,
+        "title": "Heroicons",
+        "url": "https://heroicons.com",
+        "category": "design",
+        "description": "Free MIT-licensed SVG icons for UI projects",
+        "tags": ["icons", "svg", "design"],
+        "popularity": 82
+    },
+    {
+        "id": 39,
+        "title": "Shields.io",
+        "url": "https://shields.io",
+        "category": "tools",
+        "description": "Customizable badges for GitHub projects and documentation",
+        "tags": ["badges", "github", "docs"],
+        "popularity": 80
+    },
+    {
+        "id": 40,
+        "title": "Glitch",
+        "url": "https://glitch.com",
+        "category": "deployment",
+        "description": "Platform to build, remix, and instantly deploy web apps",
+        "tags": ["hosting", "fullstack", "deployment"],
+        "popularity": 83
+    },
+
+    {
+        "id": 20,
+        "title": "Vercel",
+        "url": "https://vercel.com",
+        "category": "deployment",
+        "description": "Platform for deploying frontend apps globally with zero config",
+        "tags": ["vercel", "hosting", "frontend"],
+        "popularity": 85
+    },
+
+  {
+    "id": 1,
+    "title": "MDN Web Docs",
+    "url": "https://developer.mozilla.org",
+    "category": "documentation",
+    "description": "Comprehensive documentation for web technologies including HTML, CSS, and JavaScript",
+    "tags": ["html", "css", "javascript", "docs", "web"],
+    "popularity": 95
+  },
+  {
+    "id": 2,
+    "title": "CSS Tricks",
+    "url": "https://css-tricks.com",
+    "category": "tutorials",
+    "description": "Tips, tricks, and techniques for using Cascading Style Sheets",
+    "tags": ["css", "design", "frontend", "layout"],
+    "popularity": 88
+  },
+  {
+    "id": 3,
+    "title": "JavaScript Info",
+    "url": "https://javascript.info",
+    "category": "tutorials",
+    "description": "Modern JavaScript tutorial from the basics to advanced topics with examples",
+    "tags": ["javascript", "tutorial", "es6", "modern-js"],
+    "popularity": 92
+  },
+  {
+    "id": 4,
+    "title": "React Documentation",
+    "url": "https://reactjs.org",
+    "category": "frameworks",
+    "description": "Official React documentation and tutorial for building user interfaces",
+    "tags": ["react", "javascript", "frontend", "ui"],
+    "popularity": 90
+  },
+  {
+    "id": 5,
+    "title": "Vue.js Guide",
+    "url": "https://vuejs.org",
+    "category": "frameworks",
+    "description": "Progressive JavaScript framework for building user interfaces",
+    "tags": ["vue", "javascript", "frontend", "framework"],
+    "popularity": 85
+  },
+  {
+    "id": 6,
+    "title": "Web.dev",
+    "url": "https://web.dev",
+    "category": "learning",
+    "description": "Google's resource for modern web development best practices",
+    "tags": ["pwa", "performance", "best-practices", "google"],
+    "popularity": 82
+  },
+  {
+    "id": 7,
+    "title": "FreeCodeCamp",
+    "url": "https://freecodecamp.org",
+    "category": "learning",
+    "description": "Learn to code for free with thousands of interactive coding challenges",
+    "tags": ["tutorial", "coding", "free", "courses"],
+    "popularity": 94
+  },
+  {
+    "id": 8,
+    "title": "Stack Overflow",
+    "url": "https://stackoverflow.com",
+    "category": "community",
+    "description": "Community-driven Q&A platform for programmers",
+    "tags": ["q&a", "help", "programming", "community"],
+    "popularity": 98
+  },
+  {
+    "id": 9,
+    "title": "GitHub",
+    "url": "https://github.com",
+    "category": "tools",
+    "description": "Platform for version control and collaboration using Git",
+    "tags": ["git", "version-control", "collaboration", "open-source"],
+    "popularity": 96
+  },
+  {
+    "id": 10,
+    "title": "CodePen",
+    "url": "https://codepen.io",
+    "category": "tools",
+    "description": "Online code editor and open-source learning environment",
+    "tags": ["editor", "sandbox", "frontend", "experiments"],
+    "popularity": 84
+  },
+  {
+    "id": 11,
+    "title": "Dev.to",
+    "url": "https://dev.to",
+    "category": "community",
+    "description": "Community of software developers getting together to help one another",
+    "tags": ["blog", "community", "articles", "programming"],
+    "popularity": 87
+  },
+  {
+    "id": 12,
+    "title": "Smashing Magazine",
+    "url": "https://smashingmagazine.com",
+    "category": "articles",
+    "description": "Online magazine for professional web designers and developers",
+    "tags": ["design", "ux", "ui", "web-development"],
+    "popularity": 83
+  },
+  {
+    "id": 13,
+    "title": "Can I Use",
+    "url": "https://caniuse.com",
+    "category": "tools",
+    "description": "Browser support tables for modern web technologies",
+    "tags": ["compatibility", "browsers", "css", "javascript"],
+    "popularity": 89
+  },
+  {
+    "id": 14,
+    "title": "CSS Grid Guide",
+    "url": "https://cssgrid.io",
+    "category": "courses",
+    "description": "Free video course by Wes Bos on CSS Grid layout",
+    "tags": ["css", "grid", "layout", "free-course"],
+    "popularity": 81
+  },
+  {
+    "id": 15,
+    "title": "Flexbox Froggy",
+    "url": "https://flexboxfroggy.com",
+    "category": "learning",
+    "description": "A game for learning CSS flexbox properties",
+    "tags": ["css", "flexbox", "game", "learning"],
+    "popularity": 79
+  },
+  {
+    "id": 16,
+    "title": "Node.js Docs",
+    "url": "https://nodejs.org",
+    "category": "documentation",
+    "description": "Official Node.js JavaScript runtime documentation",
+    "tags": ["node", "javascript", "backend", "runtime"],
+    "popularity": 86
+  },
+  {
+    "id": 17,
+    "title": "Next.js",
+    "url": "https://nextjs.org",
+    "category": "frameworks",
+    "description": "The React framework for production-grade applications",
+    "tags": ["react", "framework", "ssr", "vercel"],
+    "popularity": 88
+  },
+  {
+    "id": 18,
+    "title": "TypeScript",
+    "url": "https://typescriptlang.org",
+    "category": "languages",
+    "description": "JavaScript with syntax for types - scalable web applications",
+    "tags": ["typescript", "javascript", "typed", "microsoft"],
+    "popularity": 91
+  },
+  {
+    "id": 19,
+    "title": "Tailwind CSS",
+    "url": "https://tailwindcss.com",
+    "category": "frameworks",
+    "description": "A utility-first CSS framework for rapid UI development",
+    "tags": ["css", "framework", "utility", "design"],
+    "popularity": 90
+  },
+  {
+    "id": 20,
+    "title": "VS Code",
+    "url": "https://code.visualstudio.com",
+    "category": "tools",
+    "description": "Free source-code editor made by Microsoft",
+    "tags": ["editor", "ide", "microsoft", "development"],
+    "popularity": 95
+  },
+  {
+    "id": 21,
+    "title": "Google Fonts",
+    "url": "https://fonts.google.com",
+    "category": "resources",
+    "description": "Library of free licensed font families",
+    "tags": ["fonts", "typography", "design", "free"],
+    "popularity": 85
+  },
+  {
+    "id": 22,
+    "title": "Font Awesome",
+    "url": "https://fontawesome.com",
+    "category": "resources",
+    "description": "The web's most popular icon set and toolkit",
+    "tags": ["icons", "ui", "vector", "design"],
+    "popularity": 87
+  },
+  {
+    "id": 23,
+    "title": "Unsplash",
+    "url": "https://unsplash.com",
+    "category": "resources",
+    "description": "Beautiful free images and photos for your projects",
+    "tags": ["photos", "images", "free", "stock"],
+    "popularity": 89
+  },
+  {
+    "id": 24,
+    "title": "Figma",
+    "url": "https://figma.com",
+    "category": "tools",
+    "description": "Collaborative web application for interface design",
+    "tags": ["design", "ui", "ux", "collaboration"],
+    "popularity": 92
+  },
+  {
+    "id": 25,
+    "title": "Netlify",
+    "url": "https://netlify.com",
+    "category": "hosting",
+    "description": "Platform for deploying modern static websites",
+    "tags": ["hosting", "deployment", "static", "jamstack"],
+    "popularity": 86
+  },
+  {
+    "id": 26,
+    "title": "Vercel",
+    "url": "https://vercel.com",
+    "category": "hosting",
+    "description": "Platform for frontend frameworks and static sites",
+    "tags": ["hosting", "deployment", "nextjs", "serverless"],
+    "popularity": 84
+  },
+  {
+    "id": 27,
+    "title": "CSS Animation Rocks",
+    "url": "https://cssanimation.rocks",
+    "category": "tutorials",
+    "description": "Resources and tutorials for CSS animations and transitions",
+    "tags": ["css", "animation", "transitions", "effects"],
+    "popularity": 76
+  },
+  {
+    "id": 28,
+    "title": "JavaScript 30",
+    "url": "https://javascript30.com",
+    "category": "courses",
+    "description": "30 day vanilla JavaScript coding challenge",
+    "tags": ["javascript", "challenge", "free", "wes-bos"],
+    "popularity": 83
+  },
+  {
+    "id": 29,
+    "title": "Regexr",
+    "url": "https://regexr.com",
+    "category": "tools",
+    "description": "Online tool to learn, build, and test regular expressions",
+    "tags": ["regex", "tools", "learning", "patterns"],
+    "popularity": 78
+  },
+  {
+    "id": 30,
+    "title": "NPM",
+    "url": "https://npmjs.com",
+    "category": "tools",
+    "description": "Package manager for JavaScript and world's largest software registry",
+    "tags": ["packages", "javascript", "dependencies", "node"],
+    "popularity": 93
+  },
+  {
+    "id": 31,
+    "title": "GitHub Pages",
+    "url": "https://pages.github.com",
+    "category": "hosting",
+    "description": "Static site hosting service directly from GitHub repositories",
+    "tags": ["hosting", "free", "static", "github"],
+    "popularity": 82
+  },
+  {
+    "id": 32,
+    "title": "Codecademy",
+    "url": "https://codecademy.com",
+    "category": "learning",
+    "description": "Interactive platform for learning programming languages",
+    "tags": ["courses", "interactive", "programming", "learning"],
+    "popularity": 85
+  },
+  {
+    "id": 33,
+    "title": "Udemy",
+    "url": "https://udemy.com",
+    "category": "courses",
+    "description": "Online learning platform with thousands of programming courses",
+    "tags": ["courses", "video", "paid", "learning"],
+    "popularity": 87
+  },
+  {
+    "id": 34,
+    "title": "Pluralsight",
+    "url": "https://pluralsight.com",
+    "category": "courses",
+    "description": "Technology skills platform with expert-led courses",
+    "tags": ["courses", "tech", "skills", "enterprise"],
+    "popularity": 80
+  },
+  {
+    "id": 35,
+    "title": "CSS Reference",
+    "url": "https://cssreference.io",
+    "category": "documentation",
+    "description": "Visual guide to the most popular CSS properties",
+    "tags": ["css", "reference", "visual", "properties"],
+    "popularity": 79
+  },
+  {
+    "id": 36,
+    "title": "HTML Reference",
+    "url": "https://htmlreference.io",
+    "category": "documentation",
+    "description": "Free guide to all HTML elements and attributes",
+    "tags": ["html", "reference", "elements", "attributes"],
+    "popularity": 77
+  },
+  {
+    "id": 37,
+    "title": "JavaScript Reference",
+    "url": "https://javascriptreference.io",
+    "category": "documentation",
+    "description": "Modern JavaScript reference with examples",
+    "tags": ["javascript", "reference", "examples", "modern"],
+    "popularity": 81
+  },
+  {
+    "id": 38,
+    "title": "Web Platform Docs",
+    "url": "https://webplatform.org",
+    "category": "documentation",
+    "description": "Community-driven documentation of web platform technologies",
+    "tags": ["docs", "web", "community", "standards"],
+    "popularity": 75
+  },
+  {
+    "id": 39,
+    "title": "Google Developers",
+    "url": "https://developers.google.com",
+    "category": "documentation",
+    "description": "Resources and documentation for Google developer products",
+    "tags": ["google", "api", "docs", "tools"],
+    "popularity": 88
+  },
+  {
+    "id": 40,
+    "title": "Mozilla Developer Network",
+    "url": "https://developer.mozilla.org",
+    "category": "documentation",
+    "description": "Resources for developers by developers",
+    "tags": ["mozilla", "docs", "web", "standards"],
+    "popularity": 94
+  }
+  
+]
